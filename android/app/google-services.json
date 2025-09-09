@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1007028179139",
+    "project_id": "olxx-91ead",
+    "storage_bucket": "olxx-91ead.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1007028179139:android:8d0e47c2e290bd93afd276",
+        "android_client_info": {
+          "package_name": "com.example.olx"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB3c7alDW9P5zLgXV-wk5ACfa07mdGdolg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
